@@ -2,6 +2,19 @@
   "note": "公告流：本地预置部分为调研核实的官方入口；部署后由脚本每4小时自动巡检官网，新公告自动加入并推送提醒",
   "announcements": [
     {
+      "id": "auto-js_zzb-9182681831",
+      "title": "关于开展江苏省2027年应届优秀大学毕业生选调县级以上机关职位（名校优生）考察工作的公告\n              012026-12",
+      "url": "http://www.jszzb.gov.cn/tzgg/art/2026/art_f219a9fa26714c44a9a7dffea62569aa.html",
+      "date": "2026-12-01",
+      "region": "江苏",
+      "exam_type": "省考",
+      "owner": [
+        "A"
+      ],
+      "discovered_display": "2026年12月01日 21:53 收录",
+      "source": "江苏省委组织部（公务员招录）"
+    },
+    {
       "id": "auto-js_cz_teacher-7251922660",
       "title": "“才聚龙城 智引京才”常州赴京“四对接”校园招聘收获颇丰",
       "url": "https://rsj.changzhou.gov.cn/html/czrsj/2026/HBPDPLJC_1120/49995.html",
