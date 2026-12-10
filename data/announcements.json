@@ -2,6 +2,20 @@
   "note": "公告流：本地预置部分为调研核实的官方入口；部署后由脚本每4小时自动巡检官网，新公告自动加入并推送提醒",
   "announcements": [
     {
+      "id": "auto-js_rss-7879917116",
+      "title": "江苏省2026年基层事业单位专项招聘...2026-12-10",
+      "url": "https://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78504_11872875.html",
+      "date": "2026-12-10",
+      "region": "江苏",
+      "exam_type": "事业编",
+      "owner": [
+        "A",
+        "B"
+      ],
+      "discovered_display": "2026年12月11日 03:10 收录",
+      "source": "江苏人社厅（事业编/教师编）"
+    },
+    {
       "id": "auto-js_zzb-9182681831",
       "title": "关于开展江苏省2027年应届优秀大学毕业生选调县级以上机关职位（名校优生）考察工作的公告\n              012026-12",
       "url": "http://www.jszzb.gov.cn/tzgg/art/2026/art_f219a9fa26714c44a9a7dffea62569aa.html",
