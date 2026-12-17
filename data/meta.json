@@ -1,18 +1,12 @@
 {
-  "last_updated_display": "2026年12月17日 22:49",
-  "last_updated_iso": "2026-12-17T22:49+08:00",
+  "last_updated_display": "2026年12月18日 04:14",
+  "last_updated_iso": "2026-12-18T04:14+08:00",
   "next_check_hours": 4,
   "run_ok": true,
-  "run_at_utc": "2026-12-17T14:49Z",
+  "run_at_utc": "2026-12-17T20:14Z",
   "sources_ok": 9,
   "sources_total": 14,
   "sources_status": [
-    {
-      "id": "zj_gwy",
-      "name": "浙江人事考试网",
-      "ok": false,
-      "error": "SSLError: HTTPSConnectionPool(host='gwy.zjks.gov.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gwy.zjks.gov.cn'. (_ssl.c:1018)\")))"
-    },
     {
       "id": "gk2027",
       "name": "国考2027专题站",
@@ -20,10 +14,10 @@
       "error": null
     },
     {
-      "id": "sh_gwy",
-      "name": "上海市公务员局",
-      "ok": true,
-      "error": null
+      "id": "zj_gwy",
+      "name": "浙江人事考试网",
+      "ok": false,
+      "error": "SSLError: HTTPSConnectionPool(host='gwy.zjks.gov.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gwy.zjks.gov.cn'. (_ssl.c:1018)\")))"
     },
     {
       "id": "ah_apta",
@@ -38,14 +32,14 @@
       "error": null
     },
     {
-      "id": "ah_hrss",
-      "name": "安徽人社厅（省直事业编专栏）",
+      "id": "sh_gwy",
+      "name": "上海市公务员局",
       "ok": true,
       "error": null
     },
     {
-      "id": "js_sq_teacher",
-      "name": "宿迁人社局（江苏教师编示例源）",
+      "id": "ah_hrss",
+      "name": "安徽人社厅（省直事业编专栏）",
       "ok": true,
       "error": null
     },
@@ -56,8 +50,8 @@
       "error": null
     },
     {
-      "id": "js_cz_teacher",
-      "name": "常州人社局（江苏教师编示例源）",
+      "id": "js_sq_teacher",
+      "name": "宿迁人社局（江苏教师编示例源）",
       "ok": true,
       "error": null
     },
@@ -68,16 +62,22 @@
       "error": null
     },
     {
+      "id": "js_cz_teacher",
+      "name": "常州人社局（江苏教师编示例源）",
+      "ok": true,
+      "error": null
+    },
+    {
       "id": "ah_xf",
       "name": "安徽先锋网",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ahxf.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ahxf.gov.cn', port=443) at 0x73b2807b5f10>, 'Connection to www.ahxf.gov.cn timed out. (connect timeout=20)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ahxf.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ahxf.gov.cn', port=443) at 0x76f6125af2d0>, 'Connection to www.ahxf.gov.cn timed out. (connect timeout=20)'))"
     },
     {
       "id": "csj",
       "name": "长三角公务员考录一体化平台",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.csjgwy.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csjgwy.com', port=443) at 0x73b2807a6050>, 'Connection to www.csjgwy.com timed out. (connect timeout=20)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.csjgwy.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csjgwy.com', port=443) at 0x76f6125ac610>, 'Connection to www.csjgwy.com timed out. (connect timeout=20)'))"
     },
     {
       "id": "zj_rlsbt",
