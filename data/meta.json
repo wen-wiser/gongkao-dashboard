@@ -1,9 +1,9 @@
 {
-  "last_updated_display": "2026年12月30日 03:39",
-  "last_updated_iso": "2026-12-30T03:39+08:00",
+  "last_updated_display": "2026年12月30日 09:07",
+  "last_updated_iso": "2026-12-30T09:07+08:00",
   "next_check_hours": 4,
   "run_ok": true,
-  "run_at_utc": "2026-12-29T19:40Z",
+  "run_at_utc": "2026-12-30T01:08Z",
   "sources_ok": 9,
   "sources_total": 14,
   "sources_status": [
@@ -20,8 +20,8 @@
       "error": null
     },
     {
-      "id": "js_rss",
-      "name": "江苏人社厅（事业编/教师编）",
+      "id": "sh_gwy",
+      "name": "上海市公务员局",
       "ok": true,
       "error": null
     },
@@ -32,8 +32,14 @@
       "error": null
     },
     {
-      "id": "sh_gwy",
-      "name": "上海市公务员局",
+      "id": "js_rss",
+      "name": "江苏人社厅（事业编/教师编）",
+      "ok": true,
+      "error": null
+    },
+    {
+      "id": "js_zzb",
+      "name": "江苏省委组织部（公务员招录）",
       "ok": true,
       "error": null
     },
@@ -44,8 +50,8 @@
       "error": null
     },
     {
-      "id": "js_zzb",
-      "name": "江苏省委组织部（公务员招录）",
+      "id": "js_sq_teacher",
+      "name": "宿迁人社局（江苏教师编示例源）",
       "ok": true,
       "error": null
     },
@@ -62,22 +68,16 @@
       "error": null
     },
     {
-      "id": "js_sq_teacher",
-      "name": "宿迁人社局（江苏教师编示例源）",
-      "ok": true,
-      "error": null
-    },
-    {
       "id": "ah_xf",
       "name": "安徽先锋网",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ahxf.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ahxf.gov.cn', port=443) at 0x7fb5db1af410>, 'Connection to www.ahxf.gov.cn timed out. (connect timeout=20)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.ahxf.gov.cn', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.ahxf.gov.cn', port=443) at 0x7f09cefbb690>, 'Connection to www.ahxf.gov.cn timed out. (connect timeout=20)'))"
     },
     {
       "id": "csj",
       "name": "长三角公务员考录一体化平台",
       "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.csjgwy.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csjgwy.com', port=443) at 0x7fb5db1aa910>, 'Connection to www.csjgwy.com timed out. (connect timeout=20)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.csjgwy.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.csjgwy.com', port=443) at 0x7f09cefad0d0>, 'Connection to www.csjgwy.com timed out. (connect timeout=20)'))"
     },
     {
       "id": "zj_rlsbt",
