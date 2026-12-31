@@ -2,6 +2,20 @@
   "note": "公告流：本地预置部分为调研核实的官方入口；部署后由脚本每4小时自动巡检官网，新公告自动加入并推送提醒",
   "announcements": [
     {
+      "id": "auto-js_zzb-2661540864",
+      "title": "江苏省省管领导干部任职前公示\n              312026-12",
+      "url": "http://www.jszzb.gov.cn/gbrm/art/2026/art_ca5556ae724a4dd69483588523cb1a97.html",
+      "date": "2026-12-31",
+      "region": "江苏",
+      "exam_type": "省考",
+      "owner": [
+        "A",
+        "B"
+      ],
+      "discovered_display": "2026年12月31日 19:52 收录",
+      "source": "江苏省委组织部（公务员招录）"
+    },
+    {
       "id": "auto-js_rss-7879917116",
       "title": "江苏省2026年基层事业单位专项招聘...2026-12-10",
       "url": "https://jshrss.jiangsu.gov.cn/art/2026/12/10/art_78504_11872875.html",
